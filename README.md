@@ -58,14 +58,12 @@ O módulo de busca automatizada de endereços necessita de uma biblioteca extern
    ```bash
    pip install requests
 
-Para inicializar o sistema pela primeira vez e gerar de forma totalmente automatizada a estrutura de tabelas relacionais do banco de dados, execute o seguinte comando:
-
-   ```Bash
-python main.py
+5. Para inicializar o sistema pela primeira vez e gerar de forma totalmente automatizada a estrutura de tabelas relacionais do banco de dados, execute o seguinte comando:
+   ```bash
+   python main.py
 
 (Nota: Nas execuções diárias subsequentes, o usuário local poderá apenas dar um duplo clique diretamente no arquivo executável ABRIR_SISTEMA.bat para iniciar o software, dispensando a necessidade de reabrir o terminal manualmente).
 
----
 
 ## 📊 Gerenciamento de Dados e Homologação
 
@@ -94,5 +92,11 @@ Como o SQLite armazena as informações localmente em um arquivo único compacta
 2. Inicialize o DB Browser e clique na opção **"Abrir Banco de Dados"** (*Open Database*).
 3. Navegue até a pasta do sistema e selecione o arquivo **`igreja_local.db`**.
 4. Através da aba *"Navegar Dados"* (*Browse Data*), é possível inspecionar visualmente a persistência correta de cada membro cadastrado, fluxo de caixa ou registro de cesta básica armazenado pelo Python.
+
+
+## 📝 Autor
+
+* **Wagner da Silva Pimentel**
+* Estudante de Análise e Desenvolvimento de Sistemas (ADS)
 
 ---
