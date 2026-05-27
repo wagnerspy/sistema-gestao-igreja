@@ -12,7 +12,7 @@ O projeto está diretamente alinhado com as Metas dos Objetivos de Desenvolvimen
 * **👥 Gestão de Membros:** Cadastro, consulta e atualização de dados demográficos de membros.
 * **🌐 Integração com API ViaCEP:** Automatização do preenchimento de endereços a partir do CEP, minimizando erros manuais.
 * **🏢 Organização por Departamentos:** Divisão interna e associação de cargos específicos.
-* **💰 Módulo Financeiro:** Registro simplificado de fluxos de caixa (entradas e saídas) para prestação de contas.
+* **💰 Módulo Financeiro:** Registro simplificado de fluxos de caixa (entradas) para prestação de contas.
 * **🤝 Módulo Solidariedade:** Controle rigoroso de inventário e registro de entregas de cestas básicas para apoio social à comunidade.
 * **📊 Relatórios Automatizados:** Geração instantânea de listas de aniversariantes do mês e estatísticas gerais da instituição.
 
